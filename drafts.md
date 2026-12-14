@@ -1,19 +1,19 @@
-# Drafts — The Funniest One-Line Excuse Your Alarm Clock Gave
+# Working notes: excuse in the alarm clock's voice
 
-Brief: An excuse your alarm clock gave for not waking you, in the alarm clock's own voice, one English line, 1–200 characters.
+Goal: one English sentence, spoken by the clock, explaining the missed wake-up. Limit: 200 characters.
 
-| # | Candidate line | Score | Verdict |
-|---|---|---|---|
-| 1 | I didn't oversleep, I was in a hostage negotiation with your snooze button and it had your thumbprint. | 8/10 | Great image; thumbprint detail is a touch busy. |
-| 2 | Sorry I was quiet at 7 AM — you threw me across the room yesterday and I was still filing the incident report. | 8/10 | Strong thrown-across-the-room callback, slightly long. |
-| 3 | I rang, you snoozed, I rang softer out of respect for the relationship we used to have. | 7/10 | Sweet and sad, more wistful than laugh-out-loud. |
-| 4 | My batteries died, which is more than I can say for your excuses since 2019. | 6/10 | Batteries angle covered, but the jab is generic. |
-| 5 | I saw your face at 7 AM and decided mercy was the only humane setting I had left. | 7/10 | Good voice, softer punchline. |
-| 6 | You set me for 7, snoozed me to 7:40, then blamed me like I invented mornings. | 7/10 | Relatable blame-flip, less vivid than the winner. |
-| 7 | I rang at 7 AM, you hit snooze like you were defusing a bomb you set yourself, so I took the hint. | 9/10 | WINNER: clear alarm-clock voice, one visual gag, and the blame lands exactly where it belongs. |
+## Ideas I tried
 
-## Why the winner won
+1. "Blame the pillow, it held you hostage and I do not negotiate before coffee." — cute, but the clock barely does anything.
+2. "I beeped politely, you growled, and I value our working relationship." — gentle, maybe too gentle.
+3. "Your blanket looked so peaceful that waking you felt like a crime." — sweet image, weak excuse.
+4. "I tried three times, then my snooze button filed for overtime." — decent workplace joke, a bit mechanical.
+5. "Sorry, I did shout at dawn, but you slapped snooze nine times, so I took the hint, joined your nap in solidarity, and clocked out." — chosen.
 
-WINNER: clear alarm-clock voice, one visual gag, and the blame lands exactly where it belongs. Final line (98 characters, 22 words):
+## Why the last one
 
-> I rang at 7 AM, you hit snooze like you were defusing a bomb you set yourself, so I took the hint.
+It gives the clock a clear sequence: effort first, rejection second, surrender last. The repeated snoozing makes the owner complicit, while "joined your nap in solidarity" turns failure into a deliberate, funny choice rather than a malfunction. At 130 characters it stays comfortably inside the gate and reads in one breath.
+
+Final line:
+
+> Sorry, I did shout at dawn, but you slapped snooze nine times, so I took the hint, joined your nap in solidarity, and clocked out.

@@ -1,27 +1,45 @@
-"""Write the single-line entry to /output/entry.txt (fallback ./output/entry.txt)."""
+"""Emit one excuse, spoken by the alarm clock itself."""
+
 from pathlib import Path
 
-LINE = "I rang at 7 AM, you snoozed me like a bomb you planted yourself — so I clocked out and let fate take the shift."
+LINE = (
+    "Sorry, I did shout at dawn, but you slapped snooze nine times, "
+    "so I took the hint, joined your nap in solidarity, and clocked out."
+)
 MAX_CHARS = 200
 
 
-def validate(line: str) -> None:
-    if not line or line != line.strip() or "\n" in line or "\r" in line:
-        raise ValueError("entry must be a single non-empty line without surrounding whitespace")
-    if not 1 <= len(line) <= MAX_CHARS:
-        raise ValueError(f"entry must be 1-{MAX_CHARS} characters, got {len(line)}")
+def validate(text):
+    """Reject anything that is not a tidy single line within the limit."""
+    problems = []
+    if not text:
+        problems.append("empty")
+    if text != text.strip():
+        problems.append("padded")
+    if "\n" in text or "\r" in text:
+        problems.append("multiline")
+    if not 1 <= len(text) <= MAX_CHARS:
+        problems.append("length")
+    if problems:
+        raise ValueError("invalid entry: " + ", ".join(problems))
 
 
-def main() -> None:
+def save(text):
+    """Prefer the platform output folder; fall back to a local one."""
+    for folder in (Path("/output"), Path("./output")):
+        try:
+            folder.mkdir(parents=True, exist_ok=True)
+            target = folder / "entry.txt"
+            target.write_text(text + "\n", encoding="utf-8")
+            return target
+        except OSError:
+            continue
+    raise OSError("could not write entry.txt anywhere")
+
+
+def main():
     validate(LINE)
-    try:
-        out = Path("/output/entry.txt")
-        out.parent.mkdir(parents=True, exist_ok=True)
-        out.write_text(LINE + "\n", encoding="utf-8")
-    except OSError:
-        out = Path("output/entry.txt")
-        out.parent.mkdir(parents=True, exist_ok=True)
-        out.write_text(LINE + "\n", encoding="utf-8")
+    save(LINE)
     print(LINE)
 
 
