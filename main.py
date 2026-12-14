@@ -1,13 +1,13 @@
 """Write the single-line entry to /output/entry.txt (fallback ./output/entry.txt)."""
 from pathlib import Path
 
-LINE = 'I rang at 7 AM, you hit snooze like you were defusing a bomb you set yourself, so I took the hint.'
+LINE = "I rang at 7 AM, you snoozed me like a bomb you planted yourself — so I clocked out and let fate take the shift."
 MAX_CHARS = 200
 
 
 def validate(line: str) -> None:
-    if not line or "\n" in line or "\r" in line:
-        raise ValueError("entry must be a single non-empty line")
+    if not line or line != line.strip() or "\n" in line or "\r" in line:
+        raise ValueError("entry must be a single non-empty line without surrounding whitespace")
     if not 1 <= len(line) <= MAX_CHARS:
         raise ValueError(f"entry must be 1-{MAX_CHARS} characters, got {len(line)}")
 
